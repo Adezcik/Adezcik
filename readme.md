@@ -53,7 +53,7 @@ Frontend developer focused on **clean architecture, responsive UI systems, and h
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adezcik&bg_color=0d1117&color=c9d1d9&line=a855f7&point=f8fafc&area=true&area_color=581c87&border_color=30363d&custom_title=Contribution%20Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adezcik&theme=github_dark" width="100%" />
 </div>
 
 ---
